@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sija | Blue-collar talent from Indonesia, for employers worldwide</title>
+  <meta name="description" content="Sija, from siap kerja (&quot;ready to work&quot;), is an overseas recruitment agency connecting global workforce demand with Indonesian candidates.">
+  <meta property="og:title" content="Sija | Blue-collar talent from Indonesia">
+  <meta property="og:description" content="Overseas recruitment agency connecting global workforce demand with Indonesian candidates.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sija.selarastech.com">
+  <meta name="theme-color" content="#1a2467">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1a2467;
+      --blue: #2250f4;
+      --yellow: #f6c928;
+      --ink: #1a2467;
+      --muted: #4a5280;
+      --line: #dde1f0;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    header { padding: 28px 0; }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+    /* Replace .brand-word and .brand-icon with the official Sija logo image when available */
+    .brand-word { font-size: 2.4rem; font-weight: 800; font-style: italic; letter-spacing: -0.04em; line-height: 1; color: var(--navy); }
+    .brand-icon {
+      width: 34px; height: 34px; border-radius: 9px; background: var(--blue);
+      display: grid; place-items: center; align-self: flex-start; margin-top: 2px;
+    }
+    .brand-icon svg { width: 20px; height: 20px; }
+    .head-right { display: flex; align-items: center; gap: 18px; }
+    .by { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; color: var(--navy); text-decoration: none; }
+    .by span { display: inline-block; width: 7px; height: 7px; background: var(--yellow); margin-left: 3px; }
+    .lang { display: inline-flex; border: 1.5px solid var(--navy); border-radius: 999px; overflow: hidden; }
+    .lang button {
+      font: inherit; font-size: .8rem; font-weight: 700; letter-spacing: .04em;
+      padding: 6px 12px; border: 0; background: transparent; color: var(--navy); cursor: pointer;
+    }
+    .lang button[aria-pressed="true"] { background: var(--navy); color: #fff; }
+    .lang button:focus-visible { outline: 3px solid var(--yellow); outline-offset: -3px; }
+
+    /* Hero */
+    .hero { padding: 40px 0 56px; }
+    .hero h1 {
+      font-size: clamp(2rem, 5.2vw, 3.4rem);
+      line-height: 1.12; letter-spacing: -0.03em; font-weight: 800; max-width: 17ch;
+    }
+    .hero p { margin-top: 20px; max-width: 58ch; font-size: 1.1rem; color: var(--muted); }
+    .hero p em { color: var(--navy); font-style: italic; font-weight: 600; }
+    .cta-row { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block; padding: 14px 26px; border-radius: 10px; font-weight: 700;
+      text-decoration: none; font-size: 1rem; transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 20px rgba(34,80,244,.25); }
+    .btn-ghost { border: 2px solid var(--navy); color: var(--navy); }
+
+    /* Two sides */
+    .sides { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .side { border-radius: 16px; padding: 32px; color: #fff; }
+    .side.global { background: var(--blue); }
+    .side.local { background: var(--navy); }
+    .side .tag { font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--yellow); }
+    .side h2 { font-size: 1.7rem; letter-spacing: -0.02em; margin: 6px 0 18px; }
+    .side ul { list-style: none; display: grid; gap: 10px; }
+    .side li { position: relative; padding-left: 22px; font-weight: 500; }
+    .side li::before { content: ""; position: absolute; left: 4px; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--yellow); }
+
+    /* Process */
+    section { padding: 56px 0 0; }
+    .eyebrow { font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); margin-bottom: 6px; }
+    h2.title { font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -0.02em; margin-bottom: 28px; }
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .step { border-top: 4px solid var(--blue); padding-top: 14px; }
+    .step:nth-child(-n+2) { border-top-color: var(--yellow); }
+    .step .num { font-size: .85rem; font-weight: 700; color: var(--muted); }
+    .step h3 { font-size: 1.15rem; margin: 2px 0 6px; }
+    .step p { font-size: .92rem; color: var(--muted); line-height: 1.5; }
+
+    /* Partners */
+    .partners { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .partner { border: 1px solid var(--line); border-radius: 14px; padding: 22px; background: #fff; }
+    .partner h3 { font-size: 1.05rem; margin-bottom: 4px; }
+    .partner p { color: var(--muted); font-size: .95rem; }
+
+    /* Contact */
+    .contact { margin-top: 72px; background: var(--navy); color: #fff; padding: 56px 0 40px; }
+    .contact h2 { font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -0.02em; }
+    .contact hr { border: 0; border-top: 1px solid rgba(255,255,255,.2); margin: 28px 0; }
+    .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .contact-grid dt { color: var(--yellow); font-weight: 700; font-size: .95rem; margin-bottom: 2px; }
+    .contact-grid dd a { text-decoration: none; font-weight: 500; word-break: break-word; }
+    .contact-grid dd a:hover { text-decoration: underline; }
+    .copy { margin-top: 36px; font-size: .85rem; color: rgba(255,255,255,.6); }
+
+    @media (max-width: 860px) {
+      .steps { grid-template-columns: repeat(2, 1fr); gap: 22px 14px; }
+      .partners, .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .sides { grid-template-columns: 1fr; }
+      .side { padding: 26px; }
+      .brand-word { font-size: 2rem; }
+      .by { font-size: 1rem; }
+      .head-right { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#" aria-label="Sija">
+        <span class="brand-word">sija</span>
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+        </span>
+      </a>
+      <div class="head-right">
+        <div class="lang" role="group" aria-label="Language / Bahasa">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="id" aria-pressed="false">ID</button>
+        </div>
+        <a class="by" href="https://selarastech.com" target="_blank" rel="noopener">selarastech<span></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="hero">
+        <h1 data-i18n="hero_h1">Blue-collar talent from Indonesia, for employers worldwide</h1>
+        <p data-i18n="hero_p">Sija, from <em>siap kerja</em> (&ldquo;ready to work&rdquo;), is an overseas recruitment agency connecting global workforce demand with Indonesian candidates.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:sija@selarastech.com" data-i18n="cta_primary">Need skilled workers? Let&rsquo;s talk</a>
+          <a class="btn btn-ghost" href="#how-it-works" data-i18n="cta_ghost">How it works</a>
+        </div>
+      </div>
+
+      <div class="sides">
+        <div class="side global">
+          <div class="tag" data-i18n="g_tag">Global market</div>
+          <h2 data-i18n="g_h">We find the demand</h2>
+          <ul>
+            <li data-i18n="g_1">Identify blue-collar workforce needs</li>
+            <li data-i18n="g_2">Source clients in Germany</li>
+            <li data-i18n="g_3">Reach wider global markets</li>
+          </ul>
+        </div>
+        <div class="side local">
+          <div class="tag" data-i18n="l_tag">Indonesia</div>
+          <h2 data-i18n="l_h">We find the people</h2>
+          <ul>
+            <li data-i18n="l_1">Recruit candidates</li>
+            <li data-i18n="l_2">Filter them against each role</li>
+            <li data-i18n="l_3">Prepare them to work abroad</li>
+          </ul>
+        </div>
+      </div>
+
+      <section id="how-it-works">
+        <div class="eyebrow" data-i18n="p_eyebrow">Our process</div>
+        <h2 class="title" data-i18n="p_title">From demand to deployment in five steps</h2>
+        <div class="steps">
+          <div class="step"><div class="num">01</div><h3 data-i18n="s1_h">Demand</h3><p data-i18n="s1_p">Identify employer workforce needs.</p></div>
+          <div class="step"><div class="num">02</div><h3 data-i18n="s2_h">Recruit</h3><p data-i18n="s2_p">Source candidates across Indonesia.</p></div>
+          <div class="step"><div class="num">03</div><h3 data-i18n="s3_h">Filter</h3><p data-i18n="s3_p">Match candidates against each role.</p></div>
+          <div class="step"><div class="num">04</div><h3 data-i18n="s4_h">Prepare</h3><p data-i18n="s4_p">Get candidates ready to work abroad.</p></div>
+          <div class="step"><div class="num">05</div><h3 data-i18n="s5_h">Deploy</h3><p data-i18n="s5_p">Place talent with employers.</p></div>
+        </div>
+      </section>
+
+      <section id="partners">
+        <div class="eyebrow" data-i18n="pt_eyebrow">Our partners</div>
+        <h2 class="title" data-i18n="pt_title">Working with trusted partners</h2>
+        <div class="partners">
+          <div class="partner"><h3>Taranova Group GmbH</h3><p data-i18n="pt1">Finding clients in Germany</p></div>
+          <div class="partner"><h3 data-i18n="pt2_h">LPK partner</h3><p data-i18n="pt2">Preparing candidates in Indonesia</p></div>
+          <div class="partner"><h3>Hiringmaps</h3><p data-i18n="pt3">Indonesian partner for serving the global market</p></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="contact" id="contact">
+      <div class="wrap">
+        <h2 data-i18n="c_h">Need skilled workers? Let&rsquo;s talk.</h2>
+        <hr>
+        <dl class="contact-grid">
+          <div><dt>Email</dt><dd><a href="mailto:sija@selarastech.com">sija@selarastech.com</a></dd></div>
+          <div><dt data-i18n="c_phone">Phone</dt><dd><a href="tel:+6281288333880">+6281288333880</a></dd></div>
+          <div><dt>Website</dt><dd><a href="https://selarastech.com" target="_blank" rel="noopener">https://selarastech.com</a></dd></div>
+        </dl>
+        <p class="copy">&copy; <span id="y">2026</span> Sija by Selarastech. <span data-i18n="c_rights">All rights reserved.</span></p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      document.getElementById("y").textContent = new Date().getFullYear();
+
+      var ID = {
+        hero_h1: "Talenta blue-collar dari Indonesia, untuk pemberi kerja di seluruh dunia",
+        hero_p: "Sija, dari <em>siap kerja</em>, adalah agensi rekrutmen penempatan kerja luar negeri yang menghubungkan kebutuhan tenaga kerja global dengan kandidat dari Indonesia.",
+        cta_primary: "Butuh tenaga kerja terampil? Mari bicara",
+        cta_ghost: "Cara kerja kami",
+        g_tag: "Pasar global",
+        g_h: "Kami temukan permintaannya",
+        g_1: "Mengidentifikasi kebutuhan tenaga kerja blue-collar",
+        g_2: "Mencari klien di Jerman",
+        g_3: "Menjangkau pasar global yang lebih luas",
+        l_tag: "Indonesia",
+        l_h: "Kami temukan orangnya",
+        l_1: "Merekrut kandidat",
+        l_2: "Menyaring kandidat sesuai tiap posisi",
+        l_3: "Mempersiapkan mereka untuk bekerja di luar negeri",
+        p_eyebrow: "Proses kami",
+        p_title: "Dari permintaan hingga penempatan dalam lima langkah",
+        s1_h: "Permintaan", s1_p: "Mengidentifikasi kebutuhan tenaga kerja pemberi kerja.",
+        s2_h: "Rekrut", s2_p: "Mencari kandidat di seluruh Indonesia.",
+        s3_h: "Seleksi", s3_p: "Mencocokkan kandidat dengan tiap posisi.",
+        s4_h: "Persiapan", s4_p: "Menyiapkan kandidat untuk bekerja di luar negeri.",
+        s5_h: "Penempatan", s5_p: "Menyalurkan talenta kepada pemberi kerja.",
+        pt_eyebrow: "Mitra kami",
+        pt_title: "Bekerja sama dengan mitra tepercaya",
+        pt1: "Mencari klien di Jerman",
+        pt2_h: "Mitra LPK",
+        pt2: "Menyiapkan kandidat di Indonesia",
+        pt3: "Mitra Indonesia untuk melayani pasar global",
+        c_h: "Butuh tenaga kerja terampil? Mari bicara.",
+        c_phone: "Telepon",
+        c_rights: "Hak cipta dilindungi."
+      };
+      var META = {
+        en: { title: document.title, desc: document.querySelector('meta[name="description"]').content },
+        id: {
+          title: "Sija | Talenta blue-collar dari Indonesia, untuk pemberi kerja di seluruh dunia",
+          desc: "Sija, dari siap kerja, adalah agensi rekrutmen penempatan kerja luar negeri yang menghubungkan kebutuhan tenaga kerja global dengan kandidat dari Indonesia."
+        }
+      };
+
+      var nodes = Array.prototype.slice.call(document.querySelectorAll("[data-i18n]"));
+      var EN = {};
+      nodes.forEach(function (n) { EN[n.getAttribute("data-i18n")] = n.innerHTML; });
+      var buttons = document.querySelectorAll(".lang button");
+
+      function setLang(lang) {
+        var dict = lang === "id" ? ID : EN;
+        nodes.forEach(function (n) { n.innerHTML = dict[n.getAttribute("data-i18n")]; });
+        document.documentElement.lang = lang;
+        document.title = META[lang].title;
+        document.querySelector('meta[name="description"]').content = META[lang].desc;
+        buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
+        try { localStorage.setItem("sija-lang", lang); } catch (e) {}
+      }
+
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () { setLang(b.dataset.lang); });
+      });
+
+      var saved = null;
+      try { saved = localStorage.getItem("sija-lang"); } catch (e) {}
+      if (!saved && (navigator.language || "").toLowerCase().indexOf("id") === 0) saved = "id";
+      if (saved === "id") setLang("id");
+    })();
+  </script>
+</body>
+</html>
