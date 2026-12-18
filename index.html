@@ -10,6 +10,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sija.selarastech.com">
   <meta name="theme-color" content="#1a2467">
+  <link rel="icon" type="image/jpeg" href="selaras-icon.jpeg">
+  <link rel="apple-touch-icon" href="selaras-icon.jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
@@ -47,8 +49,8 @@
     }
     .brand-icon svg { width: 20px; height: 20px; }
     .head-right { display: flex; align-items: center; gap: 18px; }
-    .by { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; color: var(--navy); text-decoration: none; }
-    .by span { display: inline-block; width: 7px; height: 7px; background: var(--yellow); margin-left: 3px; }
+    .by { display: inline-flex; align-items: center; }
+    .by img { display: block; height: 20px; width: auto; }
     .lang { display: inline-flex; border: 1.5px solid var(--navy); border-radius: 999px; overflow: hidden; }
     .lang button {
       font: inherit; font-size: .8rem; font-weight: 700; letter-spacing: .04em;
@@ -120,7 +122,7 @@
       .sides { grid-template-columns: 1fr; }
       .side { padding: 26px; }
       .brand-word { font-size: 2rem; }
-      .by { font-size: 1rem; }
+      .by img { height: 16px; }
       .head-right { gap: 12px; }
     }
   </style>
@@ -140,7 +142,7 @@
           <button type="button" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" data-lang="id" aria-pressed="false">ID</button>
         </div>
-        <a class="by" href="https://selarastech.com" target="_blank" rel="noopener">selarastech<span></span></a>
+        <a class="by" href="https://selarastech.com" target="_blank" rel="noopener"><img src="Logo-Selaras.png" alt="selarastech" width="874" height="99"></a>
       </div>
     </div>
   </header>
